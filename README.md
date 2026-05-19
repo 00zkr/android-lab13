@@ -4,9 +4,9 @@ OpenStreet Locator is a small Android localization app built with OSMDroid and V
 
 ## Screenshots
 
-![OSM sender](docs/screenshots/osm-sender.png)
+<img width="300" alt="osm-sender" src="https://github.com/user-attachments/assets/89f96e5c-7fca-4853-b1ec-562ab65f7c11" />
+<img width="300" alt="osm-map" src="https://github.com/user-attachments/assets/38fd30a8-da4e-46e4-aa35-5b59bd694244" />
 
-![OSM map](docs/screenshots/osm-map.png)
 
 ## Overview
 
