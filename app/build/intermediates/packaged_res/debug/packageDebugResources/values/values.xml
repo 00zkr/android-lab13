@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#E9A23B</color>
+    <color name="brand">#2F6F73</color>
+    <string name="app_name">OpenStreet Locator</string>
+    <style name="Theme.Lab14" parent="Theme.MaterialComponents.DayNight.NoActionBar"><item name="colorPrimary">#2F6F73</item><item name="colorPrimaryVariant">#184B4F</item><item name="colorSecondary">#E9A23B</item><item name="android:fontFamily">sans</item></style>
+</resources>

@@ -1,0 +1,22 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color brand
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable panel
+id btnDemo
+id btnMap
+id coordinates
+id map
+id mapStatus
+id status
+layout activity_google_map
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.Lab14
+xml backup_rules
+xml data_extraction_rules
+xml network_security_config
